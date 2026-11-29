@@ -1,6 +1,5 @@
 # Sphinx build directories
 docs/_build/
-docs/_static/
 docs/_templates/
 
 # Python cache
@@ -12,3 +11,11 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
+
+# Packaging / build artefacts
+build/
+dist/
+*.egg-info/
+
+# Local agent instructions
+CLAUDE.md
