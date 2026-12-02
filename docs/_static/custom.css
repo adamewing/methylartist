@@ -1,0 +1,220 @@
+/*
+ * methylartist docs: light touch-ups on top of sphinx_rtd_theme.
+ * Accent colour is a muted blue; everything else stays neutral.
+ */
+
+:root {
+  --ma-accent: #2b6a94;
+  --ma-accent-dark: #1f4e6e;
+  --ma-accent-soft: #eaf2f8;
+  --ma-code-bg: #f4f7fa;
+  --ma-code-border: #d6e2ec;
+  --ma-rule: #e1e6eb;
+  --ma-text-muted: #5b6770;
+}
+
+/* ---- Page body ------------------------------------------------------- */
+
+.wy-nav-content {
+  max-width: 980px;
+}
+
+.rst-content {
+  line-height: 1.6;
+}
+
+/* ---- Headings: clearer hierarchy ------------------------------------- */
+
+.rst-content h1 {
+  color: var(--ma-accent-dark);
+  padding-bottom: 0.35em;
+  border-bottom: 3px solid var(--ma-accent);
+  margin-bottom: 0.9em;
+}
+
+.rst-content h2 {
+  color: var(--ma-accent-dark);
+  margin-top: 2.2em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--ma-rule);
+}
+
+.rst-content h3 {
+  color: var(--ma-accent);
+  margin-top: 1.8em;
+  padding-left: 0.55em;
+  border-left: 4px solid var(--ma-accent);
+}
+
+.rst-content h4 {
+  color: #333;
+  margin-top: 1.4em;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 95%;
+}
+
+/* ---- Code blocks: soft background with an accent edge ---------------- */
+
+.rst-content div[class^="highlight"],
+.rst-content pre.literal-block {
+  border: 1px solid var(--ma-code-border);
+  border-left: 4px solid var(--ma-accent);
+  border-radius: 3px;
+}
+
+.rst-content .highlight,
+.rst-content pre.literal-block {
+  background: var(--ma-code-bg);
+}
+
+.rst-content div[class^="highlight"] pre {
+  padding: 10px 14px;
+  font-size: 88%;
+  line-height: 1.5;
+}
+
+/* Inline code */
+.rst-content code.literal,
+.rst-content tt.literal {
+  color: #1f4e6e;
+  background: var(--ma-accent-soft);
+  border: 1px solid #d4e3ef;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-size: 85%;
+}
+
+/* ---- Command options: structured, card-like entries ------------------ */
+
+.rst-content dl.option {
+  margin: 0 0 0.9em 0;
+}
+
+.rst-content dl.option > dt {
+  display: block;
+  background: var(--ma-accent-soft);
+  color: var(--ma-accent-dark);
+  border-top: none;
+  border-left: 3px solid var(--ma-accent);
+  padding: 5px 10px;
+  margin-bottom: 0.3em;
+  font-size: 92%;
+  font-weight: 600;
+}
+
+.rst-content dl.option > dt .sig-name,
+.rst-content dl.option > dt .sig-prename {
+  color: var(--ma-accent-dark);
+  background: none;
+  border: none;
+}
+
+.rst-content dl.option > dd {
+  margin-left: 14px;
+  padding-left: 10px;
+}
+
+.rst-content dl.option > dd p {
+  margin-bottom: 0.4em;
+}
+
+/* "Required" and default markers inside option bodies */
+.rst-content .req {
+  display: inline-block;
+  font-size: 75%;
+  font-weight: 700;
+  color: #fff;
+  background: #b5523b;
+  border-radius: 3px;
+  padding: 0 6px;
+  margin-right: 4px;
+  vertical-align: 1px;
+  letter-spacing: 0.03em;
+}
+
+/* ---- Tables ---------------------------------------------------------- */
+
+.rst-content table.docutils thead th {
+  background: var(--ma-accent-dark);
+  color: #fff;
+  border-color: var(--ma-accent-dark);
+}
+
+.rst-content table.docutils td,
+.rst-content table.docutils th {
+  white-space: normal;
+}
+
+/* ---- Admonitions: softer palette ------------------------------------- */
+
+.rst-content .note {
+  background: #eef5fb;
+}
+.rst-content .note .admonition-title {
+  background: var(--ma-accent);
+}
+
+/* ---- Rubrics (used for option-group labels inside a section) --------- */
+
+.rst-content p.rubric {
+  color: var(--ma-accent-dark);
+  font-size: 100%;
+  margin-top: 1.4em;
+  padding-bottom: 0.2em;
+  border-bottom: 1px dashed var(--ma-rule);
+}
+
+/* ---- Figures ---------------------------------------------------------- */
+
+.rst-content .figure img,
+.rst-content figure img {
+  border: 1px solid var(--ma-rule);
+  border-radius: 3px;
+}
+
+.rst-content .figure .caption,
+.rst-content figure figcaption {
+  color: var(--ma-text-muted);
+  font-size: 90%;
+}
+
+/* ---- Sidebar ---------------------------------------------------------- */
+
+.wy-side-nav-search {
+  background-color: var(--ma-accent-dark);
+}
+
+.wy-side-nav-search input[type="text"] {
+  border-color: #163a52;
+}
+
+.wy-menu-vertical p.caption {
+  color: #8fbcd8;
+}
+
+.wy-menu-vertical a:hover {
+  background-color: #34495e;
+}
+
+.wy-nav-top {
+  background-color: var(--ma-accent-dark);
+}
+
+/* ---- Subcommand headings: large, uppercase, at any nesting level ------ */
+
+.rst-content section.subcommand > h2,
+.rst-content section.subcommand > h3,
+.rst-content section.subcommand > h4,
+.rst-content section.subcommand > h5 {
+  font-size: 165%;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ma-accent-dark);
+  margin-top: 2.4em;
+  padding: 0.35em 0 0.35em 0.6em;
+  border-left: 6px solid var(--ma-accent);
+  border-bottom: 1px solid var(--ma-rule);
+  background: linear-gradient(90deg, var(--ma-accent-soft), transparent 70%);
+}
